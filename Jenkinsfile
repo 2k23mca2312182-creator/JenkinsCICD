@@ -11,7 +11,7 @@ pipeline {
   stages {
     stage('Checkout Code') {
       steps {
-        git branch: 'main', url: 'https://github.com/<your-github-user>/terraform-jenkins-lab.git'
+        git branch: 'main', url: 'https://github.com/2k23mca2312182-creator/JenkinsCICD.git'
       }
     }
 
